@@ -1,0 +1,14 @@
+src/ui.c:60:12:digit	0	static
+src/ui.c:132:18:field	0	static
+src/ui.c:23:13:rect	8	static
+src/ui.c:26:13:label	16	static
+src/ui.c:226:13:add_item	16	static
+src/ui.c:147:15:blank	120	static
+src/ui.c:95:13:slot_name	8	static
+src/ui.c:30:6:banner	32	static
+src/ui.c:40:5:keypress	24	static
+src/ui.c:68:12:menu	136	static
+src/ui.c:103:12:slots	424	static
+src/ui.c:153:13:edit	552	static
+src/ui.c:243:13:results	504	static
+src/ui.c:349:6:ui_run	960	static

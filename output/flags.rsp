@@ -1,0 +1,1 @@
+-mthumb -mfloat-abi=hard -mcpu=cortex-m7 -mfpu=fpv5-sp-d16 -I.tools/node_modules/nwlink/dist/eadk
